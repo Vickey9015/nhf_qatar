@@ -304,21 +304,6 @@ export const promises = [
   "A later check included in the visit",
 ];
 
-export const testimonials = [
-  {
-    quote:
-      "We needed the restaurant treated after closing. The team was on time, explained what they used, and the morning shift opened as normal.",
-    name: "James P.",
-    place: "West Bay",
-  },
-  {
-    quote:
-      "Bed bugs in a guest room were dealt with the same week. Staff were discreet with our guests and the follow-up was included.",
-    name: "Noor K.",
-    place: "Lusail",
-  },
-];
-
 export const coverageAreas = [
   {
     id: "residential",

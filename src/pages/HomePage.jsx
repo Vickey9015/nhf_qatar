@@ -4,7 +4,6 @@ import Pests from "../components/Pests";
 import Solutions from "../components/Solutions";
 import Process from "../components/Process";
 import BlogTeaser from "../components/BlogTeaser";
-import Testimonials from "../components/Testimonials";
 
 export default function HomePage() {
   return (
@@ -15,7 +14,6 @@ export default function HomePage() {
       <Solutions />
       <Process />
       <BlogTeaser />
-      <Testimonials />
     </main>
   );
 }
