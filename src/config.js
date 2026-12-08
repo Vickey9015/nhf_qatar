@@ -307,12 +307,6 @@ export const promises = [
 export const testimonials = [
   {
     quote:
-      "They found where the cockroaches were coming from, treated the kitchen, and came back to check. The flat has stayed clear.",
-    name: "Fatima A.",
-    place: "Al Waab",
-  },
-  {
-    quote:
       "We needed the restaurant treated after closing. The team was on time, explained what they used, and the morning shift opened as normal.",
     name: "James P.",
     place: "West Bay",
